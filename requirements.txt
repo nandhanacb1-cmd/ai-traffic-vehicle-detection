@@ -1,0 +1,8 @@
+# Core packages used by the included source scripts.
+# Versions come from the original local environment snapshot.
+# A fresh installation of this reduced dependency set has not been tested.
+ultralytics==8.4.155
+supervision==0.30.4
+opencv-python==5.0.0.93
+numpy==2.5.3
+streamlit==1.64.0

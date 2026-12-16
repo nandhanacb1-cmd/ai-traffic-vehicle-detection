@@ -1,0 +1,12 @@
+path: dataset/yolo_dataset
+
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: car
+  1: bike
+  2: auto
+  3: bus
+  4: lorry
